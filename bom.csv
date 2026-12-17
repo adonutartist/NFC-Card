@@ -1,0 +1,7 @@
+Reference,Qty,Description,Manufacturer,Manufacturer Part Number,Package / Footprint,Source / Part Number,"Unit Cost (INR, excl. GST)","Extended Cost (INR, excl. GST)",Notes
+U1,1,NFC Forum Type 2 tag with I2C interface and energy harvesting,NXP,NT3H2111W0FHKH,"XQFN-8, 1.6 x 1.6 mm",LCSC C710403,,,Exact IC identified in the schematic; confirm stock and current price before ordering.
+R1,1,47 ohm resistor,,Not specified,0603 SMD,,,,"Value and footprint taken from PCB; manufacturer, tolerance and power rating are not specified."
+C1,1,220 nF capacitor,,Not specified,0603 SMD,,,,Value and footprint taken from PCB; dielectric and voltage rating are not specified.
+D1,1,LED,,Not specified,0805 SMD,,,,Footprint taken from PCB; LED colour and exact part number are not specified.
+AE1,1,NFC antenna etched into PCB copper,Integrated PCB feature,Not a separate component,25 x 48 mm antenna footprint,PCB copper pattern,0,0,Part of the PCB artwork; do not purchase as a separate component.
+PCB,5,2-layer FR-4 PCB fabrication,,,97.63 x 50.01 mm; 1.6 mm thick,CircuitForge 5-board prototype offer,199.80,999.00,"Estimate: 5 boards up to 100 x 100 mm for Rs 999 before 18% GST; Rs 1,178.82 including GST. Free domestic shipping stated by vendor. Subject to Gerber review and confirmation."
